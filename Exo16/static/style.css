@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: #ffffff;
+    font-family: Calibri, Arial, sans-serif;
+}
+body > h1 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 30px;
+}
+table {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto 0;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.20);
+}
+th {
+    background: #007bbd;
+    color: white;
+    padding: 10px;
+    border: 1px solid #5aa9d3;
+    font-size: 15px;
+}
+td {
+    padding: 9px;
+    font-size: 14px;
+    color: #222222;
+    border: 1px solid #dddddd;
+}
+.summary {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 0;
+    background: #eeeeee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.summary p {
+    margin: 0 10px;
+    color: #333333;
+}
+.actions {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px 0;
+    text-align: right;
+}
+.actions a {
+    text-decoration: none;
+    margin-left: 6px;
+}
+button {
+    padding: 8px 10px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+.actions a:nth-child(1) button {
+    background: #bf8f00;
+}
+.actions a:nth-child(2) button {
+    background: #ff0000;
+}
+.actions a:nth-child(3) button {
+    background: #000000;
+}
+.actions a:nth-child(4) button {
+    background: #00b300;
+}
